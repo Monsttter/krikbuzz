@@ -1,0 +1,35 @@
+{
+  "name": "krikbuzz-backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "migrate:up": "tsx src/migrations/run.ts up",
+    "migrate:down": "tsx src/migrations/run.ts down",
+    "seed:demo": "tsx src/seeds/seed-demo.ts",
+    "admin:create": "tsx src/scripts/create-admin.ts",
+    "ai:smoke": "tsx src/scripts/ai-moderation-smoke.ts",
+    "ai:product-smoke": "tsx src/scripts/ai-product-smoke.ts",
+    "test": "node --import tsx --test test/match-api.test.ts test/delivery-scoring.test.ts test/prediction-scoring.test.ts test/websocket.test.ts test/simulator.test.ts test/auth.test.ts test/chat.test.ts test/ai-moderation.test.ts test/ai-decisions.test.ts test/ollama-moderation.test.ts test/commentary-ask.test.ts",
+    "test:integration": "node --import tsx --test --test-concurrency=1 test/delivery.integration.test.ts test/websocket.integration.test.ts test/simulator.integration.test.ts test/auth.integration.test.ts test/predictions.integration.test.ts test/chat.integration.test.ts test/commentary-ask.integration.test.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "node-pg-migrate": "^9.0.1",
+    "pg": "^8.23.1",
+    "ws": "^8.23.4"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^22.15.30",
+    "@types/pg": "^8.23.1",
+    "@types/ws": "^8.18.2",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
