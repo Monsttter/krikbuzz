@@ -219,3 +219,20 @@ The request requires a public source repository and a live application kept avai
 - [WebSocket protocol](docs/WEBSOCKETS.md)
 - [Delivery integration testing](docs/DELIVERY_TESTING.md)
 - [Project history and verification evidence](docs/PROJECT_HISTORY.md)
+
+
+
+
+## Live Demo
+
+https://krikbuzz-live-murex-rho.vercel.app/
+
+### Evaluator Test Account
+
+- Email: demo@krikbuzz.test
+- Password: Rahul#123456789
+- Role: Standard user
+
+Visitors can browse live matches without authentication.
+Sign in to participate in predictions, fan chat and Ask the Match.
+All match data is simulated.
